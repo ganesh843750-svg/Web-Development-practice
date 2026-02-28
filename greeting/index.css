@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif ;
+    width: 400px;
+}
+
+input{
+padding: 10px;
+width: 100%;
+box-sizing: border-box;
+border: 1px solid rgb(7, 215, 7);
+}
+
+button {
+    background-color: rgb(7, 215, 7);
+    color: white;
+    margin-top: 4px;
+    padding: 10px 20px 10px 20px;
+    font-weight: bold;
+    text-shadow: 0px 0px 2px black;
+    border: none;
+
+}
+li a{
+    color: rgb(81, 132, 6);
+}
+li{
+    list-style: none;
+    margin-top: 5px;
+}
+ul{
+    list-style: none;
+    padding-left: 0px;
+    margin-top: 5px;
+}
+#del-btn{
+    background-color: red;
+}

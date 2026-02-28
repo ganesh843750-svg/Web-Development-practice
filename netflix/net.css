@@ -1,0 +1,13 @@
+body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   background-color: whitesmoke;
+}
+#h{
+    font-size: 80px;
+    color: aliceblue;
+    text-shadow: 0px 0px 2px black;
+    /*         right left blur color */
+}

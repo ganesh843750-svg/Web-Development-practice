@@ -1,0 +1,69 @@
+body{
+    font-family: Happy Monkey , sans-serif;
+    font-weight: normal;
+    text-align: center;
+    background-color: rgb(66, 224, 238);
+     color: white;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+    
+}
+#img{
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    border: 6px solid pink;
+}
+
+h1, h2, h3, h4, p {
+ text-shadow: 0px 0px 2px black;
+ 
+}
+
+
+#birth-year{
+background: pink;
+padding: 5px 8px;
+border-radius: 5px;
+margin: 15px auto 10px auto;
+}
+
+#birth-date{
+background: pink;
+padding: 5px 8px;
+border-radius: 5px;
+margin: 0 auto 15px auto;
+}
+
+
+.gift-img{
+background-image: url("https://img.freepik.com/free-vector/christmas-gift_1048-13374.jpg");
+border: 5px solid white;
+height: 500px;
+width: 500px;
+border-radius: 15px;
+background-size: cover;
+margin: 0 auto;
+}
+
+
+#gift-img1:hover{
+    background-image: url("https://media1.tenor.com/m/IvPOvGUUyh8AAAAC/happy-birthday-wishes-happy-birthday.gif");
+}
+
+#gift-img2:hover{
+    background-image: url("https://www.bing.com/th/id/OGC.8d8969cdec514d98b1935b8a81f2501d?o=7&cb=defcachec2&pid=1.7&rm=3&rurl=https%3a%2f%2fmedia.giphy.com%2fmedia%2f4JCiJFD0XfYQ%2fgiphy.gif&ehk=QWJ%2bfwr4OXNcR8%2fr70Xd9xXUzTw2xkR9I7PvL9owQWw%3d");
+}
+
+#gift-img3:hover{
+    background-image: url("https://media.tenor.com/cI7EcmZVL8wAAAAM/enjoy-your-day.gif");
+}
+
+#gift-img4{
+width: 800px; 
+}
+
+#gift-img4:hover{
+    background-image: url("https://media.tenor.com/jCRJxnV_LbYAAAAC/cheers.gif");
+}

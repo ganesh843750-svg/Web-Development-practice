@@ -1,0 +1,17 @@
+body{
+    background-color: greenyellow;
+    display: block;
+    align-content: center;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    
+}
+
+#increment_btn{
+    background: red;
+    color: white;
+    border-radius: 20px;
+    font-size: 30px;
+    padding: 30px;
+}

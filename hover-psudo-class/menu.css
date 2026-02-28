@@ -1,0 +1,17 @@
+a{
+    text-align: center;
+    color: white;
+    margin: 5px;
+    padding: 25px 0;
+    background: red;
+    font-size: 30px;
+    font-weight: bold;
+    display: block;
+
+}
+
+a:hover{
+
+    background-color: aqua;
+    font-size: 40px;
+}

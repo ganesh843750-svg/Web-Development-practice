@@ -1,0 +1,33 @@
+.body{
+    margin: 20px;
+}
+
+
+
+.Gani_img{
+    width: 150px;
+
+}
+.card{
+  width: 400px;
+padding: 20px;
+display: flex;
+justify-content: space-around;
+margin : 100px auto 0px auto;/* top right bottom left*/
+margin: 30px auto;/* top/bottom right/left */
+text-align: center;
+border-bottom: 7px solid #9b87e9;
+color: #10181f;
+background-color: #ffb3c6;
+font-family: Brush Script MT, cursive;
+border-radius: 8%;
+animation: alternate;
+box-shadow: inset;
+
+/* transition-property: transform;
+transition-duration: 0.3s;
+transition-timing-function: ease;
+transition-delay: 0s; */
+
+
+}

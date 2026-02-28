@@ -1,0 +1,16 @@
+.container{
+    border: 20px solid green;
+    height: 260px;
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    flex-direction: column;
+}
+.img{
+    background-color: green;
+    margin: 2px;
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+}

@@ -1,0 +1,49 @@
+@font-face {
+    font-family: orbitron;
+    src: url("orbitron-medium-webfont.ttf");
+}
+
+
+.body{
+    color:#219ebc;
+  
+     /*display: flex;
+      flex-direction: column;
+     justify-content: center;
+     align-items: center;
+    margin-right: auto;
+    margin-left: auto;
+   */
+   /*or*/
+   text-align: center;
+   font-family: orbitron;
+   margin: 0%;
+}
+
+.btn{
+    padding: 6px 12px;
+    background-color: white;
+    border: none;
+    font-family: inherit;
+    color: #219ebc;
+    font-weight: 800;
+}
+.un{
+    /* text-decoration: underline; 
+    or*/
+       border-bottom: 4px solid white;
+
+}
+#SpaceX{
+    width: 100px;
+}
+#hero{
+      background-image: url("../images/giphy.gif");
+    background-size: cover;
+    padding: 10px 0  40px 0;
+
+
+}
+h1{
+    text-shadow: 0px 0px 4px black;
+}
